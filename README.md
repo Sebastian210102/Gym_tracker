@@ -92,8 +92,22 @@ Flujo de cálculo (3 pasos):
 
 Lo único que cambia mesociclo a mesociclo es el RM (el insumo dinámico); la tabla de referencia y su lógica se mantienen fijas.
 
+5. Diseño de la API 
+
+9 end points fundamentales
+
+1. Crear mesociclo
+2. Saber el mesociclo actual
+3. Crear Dia de entreno
+4. Crear ejercicios 
+5. Leer ejercicios
+6. Crear Serie
+7. Sacar RM
+8. Sacar % pesos ejercicios brújula
+9. Comparar con semanas pasadas los ejercicios brújula
+
+
 ## 5. Pendiente / próximos pasos
 
-- Diseño de la arquitectura de la API (endpoints, entrada/salida de cada uno).
 - Diseño del dashboard (gráfica de evolución del RM, comparación entre mesociclos, volumen semanal).
 - Definición de tipos de dato exactos y validaciones (obligatoriedad de campos, rangos válidos de RIR, etc.).

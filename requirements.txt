@@ -1,0 +1,5 @@
+fastapi #Framework para la API
+uvicorn #Servidor que ejecuta la API
+sqlalchemy #ORM que va a llevar nuestros moedelos
+psycopg2-binary #Conectar python con SQL
+python-dotenv #Leer archivos variables de entorno
