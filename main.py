@@ -1,12 +1,19 @@
 from fastapi import FastAPI
+from enum import StrEnum
+from pydantic import BaseModel
+
 
 app = FastAPI()
 
+def suma_fun(a,b):
+
+    return a + b
+
 
 @app.get("/")
-async def root():
-    return {"message": "Hello World"}
+async def roo():
+    return {"saludo": "Hoola FastAPI"}
 
-@app.get("/user")
-async def root():
-    return {"message": "Hola usuario"}
+@app.get("/suma/{elemento_uno}/{elemento_dos}")
+async def suma(elemento_uno: int, elemento_dos: int):
+    return suma_fun(elemento_uno,elemento_dos)
